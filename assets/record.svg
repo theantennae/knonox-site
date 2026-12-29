@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Knonox Records">
+  <circle cx="64" cy="64" r="62" fill="#0b110f" stroke="#c8b47f" stroke-width="2"/>
+  <circle cx="64" cy="64" r="30" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="33" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="36" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="39" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="42" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="45" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="48" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="51" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="54" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/><circle cx="64" cy="64" r="57" fill="none" stroke="#d8c99e" stroke-opacity=".16" stroke-width=".65"/>
+  <path d="M24 25a53 53 0 0 1 22-10L53 37a29 29 0 0 0-10 5zM104 103a53 53 0 0 1-22 10l-7-22a29 29 0 0 0 10-5z" fill="#f3ead5" fill-opacity=".08"/>
+  <circle cx="64" cy="64" r="27" fill="#d4bf89"/>
+  <circle cx="64" cy="64" r="23.5" fill="none" stroke="#17352c" stroke-opacity=".45" stroke-width=".8"/>
+  <path d="M54 49h5.5v12.8L70.2 49H76L64.3 63.1 77 79h-6.4L59.5 65.4V79H54z" fill="#143027"/>
+</svg>
