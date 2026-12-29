@@ -1,0 +1,21 @@
+{
+  "name": "Knonox Records",
+  "short_name": "Knonox Records",
+  "description": "Official music and links for Cassady James and The Antennae on Knonox Records.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10251e",
+  "theme_color": "#10251e",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
